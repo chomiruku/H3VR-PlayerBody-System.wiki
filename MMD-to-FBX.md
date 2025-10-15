@@ -9,6 +9,6 @@ placeholder
 ## Fixing
 placeholder
 ## Separating sections
-Visit [[Separate sections]] to make your model usable in VR
+Visit [[Separate sections]] to see how to make your model usable in VR with the PlayerBody System
 ## Exporting
 placeholder
