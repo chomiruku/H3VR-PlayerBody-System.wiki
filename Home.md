@@ -1,7 +1,7 @@
 # welcome to the H3VR PlayerBody System Wiki
 
 **This is a fork of [cityrobo's H3VR PlayerBody System](https://github.com/cityrobo/H3VR-PlayerBody-System)** with additional updates and maintenance.
-You can also check out this [https://docs.google.com/document/d/1687-t-IiU6UWRv4FLVbj3EOJlaaTOiLWHnRDJ046Rwc/edit?tab=t.0#heading=h.4xagbk83jox1](older guide) for information not stated in this wiki.
+You can also check out this [older guide](https://docs.google.com/document/d/1687-t-IiU6UWRv4FLVbj3EOJlaaTOiLWHnRDJ046Rwc/edit?tab=t.0#heading=h.4xagbk83jox1) for information not stated in this wiki.
 
 ![PlayerBody System In Action](URL_TO_YOUR_IMAGE_OR_GIF)
 > *kudamakitsukasa.gif*
