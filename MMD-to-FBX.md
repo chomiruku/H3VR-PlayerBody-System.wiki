@@ -1,5 +1,4 @@
-# MMD to FBX (OPTIONAL)
-placeholder
+# This is completely optional if you aren't using an MMD model
 ## Getting models
 placeholder
 ## CATS Plugin
