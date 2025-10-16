@@ -20,6 +20,7 @@ This wiki contains all the documentation you need to make PlayerBodies.
 * **[[Texturing]]**: Texturing your model in the editor.
 * **[[Aligning]]**: Aligning your model with the template.
 * **[[Copy Tools]]**: Copying the template scripts to your model.
+* **[[Hand Poses]]**: All of the hand poses that are available.
 * **[[Testing In Editor]]**: How to test your hand poses in the editor.
 * **[[Building]]**: How to build your PlayerBody.
 * **[[Testing In Game]]**: How to test your PlayerBody ingame.
