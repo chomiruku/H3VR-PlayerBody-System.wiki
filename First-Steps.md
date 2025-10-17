@@ -4,6 +4,21 @@ This guide will walk you through setting up your development environment for cre
 
 ---
 
+## Quick Index
+
+- [Prerequisites](#prerequisites)
+- [Step 1: Install Blender](#step-1-install-blender)
+- [Step 2: Install Unity 5.6.7f1](#step-2-install-unity-567f1)
+- [Step 3: Install Image Editing Software (Optional)](#step-3-install-image-editing-software-optional)
+- [Step 4: Download the H3VR Player Body Template](#step-4-download-the-h3vr-player-body-template)
+- [Step 5: Extract and Set Up the Unity Project](#step-5-extract-and-set-up-the-unity-project)
+- [Step 6: Verify the Project Setup](#step-6-verify-the-project-setup)
+- [Step 7: Optional Verification - Test Scene](#step-7-optional-verification---test-scene)
+- [Next Steps](#next-steps)
+- [Troubleshooting](#troubleshooting)
+
+---
+
 ## Prerequisites
 
 Before beginning, ensure you have:
