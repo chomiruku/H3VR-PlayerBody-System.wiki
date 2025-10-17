@@ -1,4 +1,5 @@
 # v1.3.0 (Unreleased)
+* Add offhand method toggle for automatic or manual offhanding 
 * New template and documentation
 * Reordered hand poses
 * More types of hand poses for bolts
