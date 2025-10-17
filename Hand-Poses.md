@@ -29,6 +29,7 @@ The basic idle pose for holding nothing and doing nothing. This pose includes ba
 ---
 
 ## Gun
+![gun](https://github.com/user-attachments/assets/05fd663e-613b-4587-a752-c3377aabc604)
 
 The basic gun pose for holding any type of firearm. This pose has a blend tree that allows for trigger pull animation.
 
@@ -103,6 +104,7 @@ Hand pose available for alternate hand when grabbing a weapon, particularly suit
 ## ClosedBoltHandle
 
 ![rifleclosedbolthandle](https://github.com/user-attachments/assets/d3d29c7d-6bf4-465a-8d19-6d7da5ae4545)
+![closedbolthandle2](https://github.com/user-attachments/assets/97712a3d-3b88-4c15-8a81-78d34c56082f)
 
 Designed for charging handles on M16 or M4 style rifles and similar AR-pattern firearms.
 
@@ -111,6 +113,7 @@ Designed for charging handles on M16 or M4 style rifles and similar AR-pattern f
 ---
 
 ## ClosedBolt
+![closedbolt](https://github.com/user-attachments/assets/6231dca5-5ba9-4050-a1fe-f74810793bdc)
 
 Pose for AK-style charging handles or any charging mechanism that protrudes from the side of the weapon.
 
@@ -119,8 +122,8 @@ Pose for AK-style charging handles or any charging mechanism that protrudes from
 ---
 
 ## BoltActionRifle_Handle
-
 ![boltactionhandle](https://github.com/user-attachments/assets/cd81da93-ca96-4ff4-b9e8-2259d5616975)
+![boltactionhandle2](https://github.com/user-attachments/assets/9b4584d6-eb7b-4907-8e69-aef80e1ac920)
 
 Specialized pose for manipulating bolt action rifle handles.
 
