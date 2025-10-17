@@ -161,6 +161,12 @@ For a thorough verification that everything is working:
 
 ---
 
+## Next Steps
+
+Move on to **[[MMD to FBX]]** if you are going to be using an MMD model, or move on to **[[Separate sections]]** if you already have your own FBX model.
+
+---
+
 ## Troubleshooting
 
 ### Common Issues:
