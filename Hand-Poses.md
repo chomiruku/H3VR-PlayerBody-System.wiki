@@ -1,44 +1,143 @@
+# Hand Poses Guide
+
+This guide documents all available hand poses for weapon and item interaction. Each pose is designed for specific types of objects and interactions within the system.
+
+## Quick Index
+
+- [Idle](#idle)
+- [Gun](#gun)
+- [Mag](#mag)
+- [Handguard](#handguard)
+- [Slide](#slide)
+- [Bullet](#bullet)
+- [PinnedGrenade](#pinnedgrenade)
+- [TopCover](#topcover)
+- [Offhand](#offhand)
+- [ClosedBoltHandle](#closedbolthandle)
+- [ClosedBolt](#closedbolt)
+- [BoltActionRifle_Handle](#boltactionrifle_handle)
+- [TubeFedShotgunHandle](#tubefedshotgunhandle)
+
+---
+
 ## Idle
-This is the basic idle pose for holding nothing and doing nothing. There is some basic finger tracking on the hand, but they don't do anything.
+
+The basic idle pose for holding nothing and doing nothing. This pose includes basic finger tracking on the hand, though the fingers don't interact with any objects in this state.
+
+**Use Case:** Default hand state when not holding any items.
+
+---
 
 ## Gun
-This is the basic gun pose for holding any type of gun. There is a blend tree to allow for trigger pull.
+
+The basic gun pose for holding any type of firearm. This pose has a blend tree that allows for trigger pull animation.
+
+**Use Case:** Primary grip for all gun types (pistols, rifles, submachine guns, etc.).
+
+---
 
 ## Mag
+
+Standard pose for handling magazines of any type.
+
+**Use Case:** Picking up, inserting, or removing ammunition magazines.
+
+---
+
 ## Handguard
-This is for any type of two handed gun with a handguard. This may not work well with attachable foregrips and guns with non standard foregrips/handguards.
+
+Designed for gripping two-handed firearms with a handguard. 
+
+**Use Case:** Supporting hand grip on rifles and similar weapons.
+
+**Note:** May not work optimally with attachable foregrips or weapons with non-standard foregrip/handguard configurations.
+
+---
 
 ## Slide
+
 ![pistolslide](https://github.com/user-attachments/assets/479c5059-8184-47ed-b63b-c29fe0028553)
 
-This pose is for grabbing various types of pistol slides.
+Specialized pose for grabbing and manipulating pistol slides.
+
+**Use Case:** Pistol slides mostly.
+
+---
 
 ## Bullet
-This pose is for individual bullets, or stacked bullets.
+
+Pose designed for handling individual bullets or stacked ammunition.
+
+**Use Case:** Manual loading of individual rounds.
+
+---
 
 ## PinnedGrenade
-This pose is for grenade with a pin.
+
+Specific grip pose for handling grenades that still have their safety pin attached.
+
+**Use Case:** Holding grenades before pin removal.
+
+---
 
 ## TopCover
-No idea what activates this condition, it was already in the code.
+
+**Status:** I haven't seen where this pose activates
+
+**Use Case:** idk.
+
+---
 
 ## Offhand
+
 ![offhand](https://github.com/user-attachments/assets/8081ef0e-29b2-4dfa-9dc4-744eda29609b)
 
-This pose is for two handing weapons like pistols or one handed weapons. This also works on two handed weapons though it does look strange.
+Hand pose available for alternate hand when grabbing a weapon, particularly suited for pistols and one-handed weapons. 
+
+**Use Case:** Supporting hand when dual-wielding or stabilizing one-handed weapons.
+
+**Note:** Can be used on two-handed weapons, if a bit weird looking.
+
+---
 
 ## ClosedBoltHandle
+
 ![rifleclosedbolthandle](https://github.com/user-attachments/assets/d3d29c7d-6bf4-465a-8d19-6d7da5ae4545)
 
-This is for charging handles on m16 or m4 style rifles.
+Designed for charging handles on M16 or M4 style rifles and similar AR-pattern firearms.
+
+**Use Case:** Operating rear-mounted charging handles on AR-platform weapons.
+
+---
 
 ## ClosedBolt
-This is for AK style charging handles or handles that stick out to the side.
+
+Pose for AK-style charging handles or any charging mechanism that protrudes from the side of the weapon.
+
+**Use Case:** Operating side-mounted charging handles (AK-47, AK-74, etc.).
+
+---
 
 ## BoltActionRifle_Handle
+
 ![boltactionhandle](https://github.com/user-attachments/assets/cd81da93-ca96-4ff4-b9e8-2259d5616975)
 
-This is for bolt action handles. There is a little bit of rotational issue with bent bolt handles.
+Specialized pose for manipulating bolt action rifle handles.
+
+**Use Case:** Operating bolt actions on rifles.
+
+**Note:** Minor rotational issues may occur with bent bolt handle designs like those on a Mosin Nagant.
+
+---
 
 ## TubeFedShotgunHandle
-This is for shotgun foregrips.
+
+Pose designed for pump-action shotgun foregrips.
+
+**Use Case:** Operating the pump mechanism on tube-fed shotguns.
+
+---
+
+## Additional Notes
+
+- Some poses may require fine-tuning for specific weapon models or configurations
