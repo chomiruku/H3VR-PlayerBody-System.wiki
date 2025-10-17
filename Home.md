@@ -3,7 +3,7 @@
 **This is a fork of [cityrobo's H3VR PlayerBody System](https://github.com/cityrobo/H3VR-PlayerBody-System)** with additional updates and maintenance.\
 You can also check out this [older guide](https://docs.google.com/document/d/1687-t-IiU6UWRv4FLVbj3EOJlaaTOiLWHnRDJ046Rwc/edit?tab=t.0#heading=h.4xagbk83jox1) for information not stated in this wiki.
 
-![PlayerBody System In Action](URL_TO_YOUR_IMAGE_OR_GIF)
+![gun](https://github.com/user-attachments/assets/05fd663e-613b-4587-a752-c3377aabc604)
 > *kudamakitsukasa.gif*
 
 This wiki contains all the documentation you need to make PlayerBodies.
