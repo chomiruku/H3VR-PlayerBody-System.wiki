@@ -1,6 +1,6 @@
 # First Steps - H3VR Player Body Tutorial
 
-This guide will walk you through setting up your development environment for creating custom player bodies in H3VR (Hot Dogs, Horseshoes & Hand Grenades). Whether you're a complete beginner or have some experience, this guide will get you started.
+This guide will walk you through setting up your development environment for creating custom player bodies in H3VR.
 
 ---
 
@@ -25,7 +25,7 @@ Before beginning, ensure you have:
 - A Windows PC (Unity 5.6.7f1 only runs on Windows)
 - At least 10GB of free disk space
 - Administrator privileges to install software
-- The H3VR game installed (for optional testing)
+- The H3VR game installed
 
 ---
 
@@ -49,7 +49,7 @@ Blender is a free 3D modeling software used to create and edit player body model
 
 ## Step 2: Install Unity 5.6.7f1
 
-H3VR runs on Unity 5.6.7f1, so you must use this exact version to create compatible player bodies.
+H3VR runs on Unity 5.6.7f1 (i think).
 
 ### Installation Steps:
 1. Download **Unity Hub** from [unity.com](https://unity.com/download)
@@ -58,8 +58,6 @@ H3VR runs on Unity 5.6.7f1, so you must use this exact version to create compati
 4. Click **Install Editor** → **Archive** → **download archive**
 5. On the Unity download archive page, find **Unity 5.6.7** (released March 2018)
 6. Download and install **Unity 5.6.7f1** specifically
-
-> **Important**: Make sure you install version **5.6.7f1** exactly. Other versions will not work correctly with H3VR's framework.
 
 ### During Installation:
 - You can skip additional modules unless you want them for other projects
