@@ -21,7 +21,7 @@ This wiki contains all the documentation you need to make PlayerBodies.
 * **[[Aligning]]**: Aligning your model with the template.
 * **[[Copy Tools]]**: Copying the template scripts to your model.
 * **[[Hand Poses]]**: All of the hand poses that are available.
-* **[[Testing In Editor]]**: How to test your hand poses in the editor.
+* **[[Testing In Editor]]**: How to test your hand poses in the editor and align them better.
 * **[[Building]]**: How to build your PlayerBody.
 * **[[Testing In Game]]**: How to test your PlayerBody ingame.
 * **[[Publishing]]**: How to publish your PlayerBody on the Thunderstore.
