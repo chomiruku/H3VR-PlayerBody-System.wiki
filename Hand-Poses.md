@@ -6,16 +6,16 @@ This guide documents all available hand poses for weapon and item interaction. E
 
 - [Idle](#idle)
 - [Gun](#gun)
-- [Mag](#mag)
+- [Magazine](#magazine)
 - [Handguard](#handguard)
-- [Slide](#slide)
+- [HandgunSlide](#handgunslide)
 - [Bullet](#bullet)
 - [PinnedGrenade](#pinnedgrenade)
 - [TopCover](#topcover)
-- [Offhand](#offhand)
+- [DoubleHand](#doublehand)
 - [ClosedBoltHandle](#closedbolthandle)
 - [ClosedBolt](#closedbolt)
-- [BoltActionRifle_Handle](#boltactionrifle_handle)
+- [BoltActionHandle](#boltactionhandle)
 - [TubeFedShotgunHandle](#tubefedshotgunhandle)
 
 ---
@@ -37,7 +37,7 @@ The basic gun pose for holding any type of firearm. This pose has a blend tree t
 
 ---
 
-## Mag
+## Magazine
 
 Standard pose for handling magazines of any type.
 
@@ -55,7 +55,7 @@ Designed for gripping two-handed firearms with a handguard.
 
 ---
 
-## Slide
+## HandgunSlide
 
 ![pistolslide](https://github.com/user-attachments/assets/479c5059-8184-47ed-b63b-c29fe0028553)
 
@@ -89,7 +89,7 @@ Specific grip pose for handling grenades that still have their safety pin attach
 
 ---
 
-## Offhand
+## DoubleHand
 
 ![offhand](https://github.com/user-attachments/assets/8081ef0e-29b2-4dfa-9dc4-744eda29609b)
 
@@ -121,7 +121,7 @@ Pose for AK-style charging handles or any charging mechanism that protrudes from
 
 ---
 
-## BoltActionRifle_Handle
+## BoltActionHandle
 ![boltactionhandle](https://github.com/user-attachments/assets/cd81da93-ca96-4ff4-b9e8-2259d5616975)
 ![boltactionhandle2](https://github.com/user-attachments/assets/9b4584d6-eb7b-4907-8e69-aef80e1ac920)
 
