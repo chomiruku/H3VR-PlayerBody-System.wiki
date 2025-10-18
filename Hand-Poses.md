@@ -4,7 +4,7 @@ This guide documents all available hand poses for weapon and item interaction. E
 
 ## Quick Index
 
-- [Idle](#idle)
+- [Empty](#idle)
 - [Gun](#gun)
 - [Magazine](#magazine)
 - [Handguard](#handguard)
@@ -20,7 +20,7 @@ This guide documents all available hand poses for weapon and item interaction. E
 
 ---
 
-## Idle
+## Empty
 
 The basic idle pose for holding nothing and doing nothing. This pose includes basic finger tracking on the hand, though the fingers don't interact with any objects in this state.
 
