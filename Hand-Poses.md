@@ -4,7 +4,7 @@ This guide documents all available hand poses for weapon and item interaction. E
 
 ## Quick Index
 
-- [Empty](#idle)
+- [Empty](#empty)
 - [Gun](#gun)
 - [Magazine](#magazine)
 - [Handguard](#handguard)
