@@ -1,8 +1,9 @@
-# v1.3.0 (Unreleased)
-* Add offhand method toggle for automatic or manual offhanding 
+# v2.0.0 (Unreleased)
+* Replaced old number index based detection with gripmappings
+* Add offhand method toggle for automatic or manual offhanding
 * New template and documentation
 * Reordered hand poses
-* More types of hand poses for bolts
+* More types of hand poses
 * Fixed handguard grips
 * Fixed alternate hand teleporting to main grip after releasing main hand
 * Fixed aggressive double handing detection
