@@ -9,11 +9,12 @@ This guide will walk you through setting up your development environment for cre
 - [Prerequisites](#prerequisites)
 - [Step 1: Install Blender](#step-1-install-blender)
 - [Step 2: Install Unity 5.6.7f1](#step-2-install-unity-567f1)
-- [Step 3: Install Image Editing Software (Optional)](#step-3-install-image-editing-software-optional)
-- [Step 4: Download the H3VR Player Body Template](#step-4-download-the-h3vr-player-body-template)
-- [Step 5: Extract and Set Up the Unity Project](#step-5-extract-and-set-up-the-unity-project)
-- [Step 6: Verify the Project Setup](#step-6-verify-the-project-setup)
-- [Step 7: Optional Verification - Test Scene](#step-7-optional-verification---test-scene)
+- [Step 3: Install Thunderstore](#step-3-install-thunderstore)
+- [Step 4: Install Image Editing Software (Optional)](#step-4-install-image-editing-software-optional)
+- [Step 5: Download the H3VR Player Body Template](#step-5-download-the-h3vr-player-body-template)
+- [Step 6: Extract and Set Up the Unity Project](#step-6-extract-and-set-up-the-unity-project)
+- [Step 7: Verify the Project Setup](#step-7-verify-the-project-setup)
+- [Step 8: Optional Verification - Test Scene](#step-8-optional-verification---test-scene)
 - [Next Steps](#next-steps)
 - [Troubleshooting](#troubleshooting)
 
@@ -90,7 +91,7 @@ While not strictly required, image editing software is useful for creating and m
 
 ---
 
-## Step 4: Download the H3VR Player Body Template
+## Step 5: Download the H3VR Player Body Template
 
 The template contains all the necessary scripts, assets, and project structure needed to create player bodies for H3VR.
 
@@ -100,7 +101,7 @@ The template contains all the necessary scripts, assets, and project structure n
 
 ---
 
-## Step 5: Extract and Set Up the Unity Project
+## Step 6: Extract and Set Up the Unity Project
 
 ### Extraction:
 1. Navigate to where you downloaded the template
@@ -122,7 +123,7 @@ The template contains all the necessary scripts, assets, and project structure n
 
 ---
 
-## Step 6: Verify the Project Setup
+## Step 7: Verify the Project Setup
 
 Once Unity has finished loading, import the game scripts and you should verify that everything is working correctly.
 
@@ -145,7 +146,7 @@ Once Unity has finished loading, import the game scripts and you should verify t
 
 ---
 
-## Step 7: Optional Verification - Test Scene
+## Step 8: Optional Verification - Test Scene
 
 For a thorough verification that everything is working:
 
