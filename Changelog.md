@@ -1,12 +1,15 @@
 # v2.0.0 (Unreleased)
-* Replaced old number index based detection with gripmappings
-* Add offhand method toggle for automatic or manual offhanding
-* New template and documentation
-* Reordered hand poses
-* More types of hand poses
-* Fixed handguard grips
-* Fixed alternate hand teleporting to main grip after releasing main hand
-* Fixed aggressive double handing detection
+* Add offhand method toggle for automatic or manual doublehanding
+* Add new template
+* Add new documentation
+* Add new tutorial
+* Add more types of hand poses
+* Change order of hand poses
+* Change old number index based detection with gripmappings
+* Fix handguard grips
+* Fix alternate hand teleporting to main grip after releasing main hand
+* Fix aggressive double handing detection
+* Fix bad hand poses
 
 ## Older versions
 v1.2.0 Fixed weird multiplayer issues. Hands now lock onto PoseOverrides, or if those don't exist, the interaction center.
