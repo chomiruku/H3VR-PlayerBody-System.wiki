@@ -83,9 +83,9 @@ Specific grip pose for handling grenades that still have their safety pin attach
 
 ## TopCover
 
-**Status:** I haven't seen where this pose activates
+Pose for grabbing the top cover of belt fed machine guns or similar.
 
-**Use Case:** idk.
+**Use Case:** Reloading belt fed machine guns.
 
 ---
 
