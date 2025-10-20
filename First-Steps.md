@@ -26,6 +26,7 @@ Before beginning, ensure you have:
 - At least 10GB of free disk space
 - Administrator privileges to install software
 - The H3VR game installed
+- Thunderstore
 
 ---
 
@@ -65,7 +66,17 @@ H3VR runs on Unity 5.6.7f1 (i think).
 
 ---
 
-## Step 3: Install Image Editing Software (Optional)
+## Step 3: Install Thunderstore
+
+You need Thunderstore to run the game modded and test your playerbody.
+
+### Installation Steps:
+1. Download **Thunderstore** from [overwolf.com](https://www.overwolf.com/app/thunderstore-thunderstore_mod_manager)
+2. Install
+
+---
+
+## Step 4: Install Image Editing Software (Optional)
 
 While not strictly required, image editing software is useful for creating and modifying textures for your player body.
 
