@@ -1,4 +1,4 @@
-# Testing In Editor - How to test your playerbodies in game
+# Testing In Game - How to test your playerbodies in game
 
 This page will guide you on how to import your playerbody locally into your thunderstore profile.
 
