@@ -48,13 +48,13 @@ Scroll down and find "Import Local Mod" and click on it.
 
 Click "Select File" and find the new overwolf icon that has launched in your taskbar. That is your file picker.
 
-![overwolficon](https://github.com/user-attachments/assets/4a4408e3-81bd-413c-8531-4fc7d62406e7)
-
 ![2025-10-21 20-00-52-1](https://github.com/user-attachments/assets/276cc6de-1ca1-4cdd-9af3-ce05cf2df296)
+
+![overwolficon](https://github.com/user-attachments/assets/4a4408e3-81bd-413c-8531-4fc7d62406e7)
 
 Find the playerbody that you have built (it should be in a zip file) and double click to import, and import local mod in the next screen.
 
-To have an easier time finding your playerbody, use a file indexer program like Everything to search for your file. It should be named something like chomilk-KudamakiTsukasa_PlayerBody-1.0.0.zip, or <author>-<modname>-<version>.zip
+To have an easier time finding your playerbody, use a file indexer program like Everything to search for your file. It should be named something like chomilk-KudamakiTsukasa_PlayerBody-1.0.0.zip, or author-modname-version.zip
 
 ![2025-10-21 20-04-33-1](https://github.com/user-attachments/assets/0929a6a0-a580-403e-a98f-773b0fbfba83)
 
