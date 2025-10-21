@@ -87,3 +87,11 @@ Test using spawned camera.
 ![Testthirdperson-1](https://github.com/user-attachments/assets/690dbfec-fa32-432d-86d6-18ef0260558c)
 
 ---
+
+## Next Steps
+
+If everything is good, go on to publish your mod.
+
+If not, tweak some stuff and test again.
+
+---
