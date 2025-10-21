@@ -21,11 +21,20 @@ This page will guide you on how to import your playerbody locally into your thun
 
 Start Thunderstore
 
+![2025-10-21 19-53-25-1](https://github.com/user-attachments/assets/db9ad821-7160-4405-857c-a70ec1477529)
+
 ---
 
 ## Step 2: Create or Use Profile
 
+Select H3VR as your game
+
+![selecth3vr](https://github.com/user-attachments/assets/baaddb5e-5e13-4e11-98e5-3abaa4ee74b0)
+
 You can either create a new profile just to test your playerbody or use an existing, lightweight profile you have.
+
+![selectprofile](https://github.com/user-attachments/assets/3602ff90-00fc-4e14-afc1-bc18e580e4a4)
+
 
 ---
 
@@ -33,32 +42,28 @@ You can either create a new profile just to test your playerbody or use an exist
 
 Once you are in the main mod list, Click on the "Settings".
 
-![settings](https://github.com/user-attachments/assets/eea53aba-e601-4780-b749-7872f5848993)
-
 Next, click on "Profile".
-
-![profile](https://github.com/user-attachments/assets/d35b5c52-ebb6-442b-ad72-a40de986acc3)
 
 Scroll down and find "Import Local Mod" and click on it.
 
-![import](https://github.com/user-attachments/assets/948dabd1-033f-43fb-8268-787411beb2ee)
-
 Click "Select File" and find the new overwolf icon that has launched in your taskbar. That is your file picker.
 
-![selectfile](https://github.com/user-attachments/assets/a3c96053-c23a-446b-9e7b-3f84bacc4985)
+![overwolficon](https://github.com/user-attachments/assets/4a4408e3-81bd-413c-8531-4fc7d62406e7)
 
-![overwolficon](https://github.com/user-attachments/assets/bd887930-9d53-4996-8f0e-17820d511d77)
+![2025-10-21 20-00-52-1](https://github.com/user-attachments/assets/276cc6de-1ca1-4cdd-9af3-ce05cf2df296)
 
 Find the playerbody that you have built (it should be in a zip file) and double click to import, and import local mod in the next screen.
 
-![importfile](https://github.com/user-attachments/assets/248258d9-b05e-4477-b9f2-82c804d7828d)
+To have an easier time finding your playerbody, use a file indexer program like Everything to search for your file. It should be named something like chomilk-KudamakiTsukasa_PlayerBody-1.0.0.zip, or <author>-<modname>-<version>.zip
 
-![finishimport](https://github.com/user-attachments/assets/c7eec55e-9f88-4806-b6c0-498e6439f9f1)
+![2025-10-21 20-04-33-1](https://github.com/user-attachments/assets/0929a6a0-a580-403e-a98f-773b0fbfba83)
 
 ---
 
 ## Step 4: Start Modded
 
-placeholder
+Click on the "Modded" icon in the Thunderstore window
+
+![startmodded](https://github.com/user-attachments/assets/b5dd0922-2e45-4ae8-b7bc-1f04645c8cb9)
 
 ---
