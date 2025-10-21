@@ -7,7 +7,7 @@
 
 * **[[First Steps]]**
 * **[[MMD to FBX]]**
-* **[[Separate Meshes]]**
+* **[[Separating Meshes]]**
 * **[[Importing]]**
 * **[[Rigging]]**
 * **[[Texturing]]**
