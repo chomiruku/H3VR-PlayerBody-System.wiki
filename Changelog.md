@@ -4,8 +4,11 @@
 * Add new documentation
 * Add new tutorial
 * Add more types of hand poses
+* Add more hand animations
+* Add more leg animations
 * Change order of hand poses
-* Change old number index based detection with gripmappings
+* Change number index based hand posing to gripmapping dictionary type
+* Change ik parenting logic
 * Fix handguard grips
 * Fix alternate hand teleporting to main grip after releasing main hand
 * Fix aggressive double handing detection
