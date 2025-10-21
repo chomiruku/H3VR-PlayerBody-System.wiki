@@ -67,3 +67,23 @@ Click on the "Modded" icon in the Thunderstore window
 ![startmodded](https://github.com/user-attachments/assets/b5dd0922-2e45-4ae8-b7bc-1f04645c8cb9)
 
 ---
+
+## Step 5: Wear Body and Test
+
+Ingame, turn your left hand towards yourself to show the body menu.
+
+![Testbody-1](https://github.com/user-attachments/assets/1ca50a59-fdb2-4428-84f5-c13ae302ba4e)
+
+Go into indoor range.
+
+![Loadscene-1](https://github.com/user-attachments/assets/f605c5d6-f34c-47a1-8be8-ab6e4c4a6a88)
+
+Test hands.
+
+![Testhands-1](https://github.com/user-attachments/assets/bfec638e-45ff-409f-897f-c745e18758c4)
+
+Test using spawned camera.
+
+![Testthirdperson-1](https://github.com/user-attachments/assets/690dbfec-fa32-432d-86d6-18ef0260558c)
+
+---
