@@ -14,7 +14,7 @@ This wiki contains all the documentation you need to make PlayerBodies.
 
 * **[[First Steps]]**: Getting started from nothing.
 * **[[MMD to FBX]]**: Converting MMD models to FBX for importing. (OPTIONAL)
-* **[[Separate sections]]**: Separate sections of your model for VR use.
+* **[[Separating Meshes]]**: Separate sections of your model for VR use.
 * **[[Importing]]**: Importing your model into the editor.
 * **[[Rigging]]**: Rigging your model in the editor.
 * **[[Texturing]]**: Texturing your model in the editor.
