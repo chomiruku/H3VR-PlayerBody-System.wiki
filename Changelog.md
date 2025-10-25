@@ -1,6 +1,8 @@
 # v2.0.0 (Unreleased)
 * Add offhand method toggle for automatic or manual doublehanding
   * Inspired by JerryAr's doublehanding method, you can use the trigger to activate it instead of having automatic detection
+  * This is toggleable during playerbody build
+    * Not sure if i can have it toggleable ingame yet (will explore in future)
 * Add new template
   * This new template works for this new 2.0.0 system
 * Add new documentation
@@ -17,9 +19,6 @@
   * I don't know if these are better, but they're different
 * Add gameobject rotation toggle during playerbody build to toggle rotation when using certain hand poses
   * This is toggleable on any gripmapping, not limited to closedbolt or bolt action handles
-* Add double handing method using JerryAr's method
-  * This is toggleable during playerbody build
-    * Not sure if i can have it toggleable ingame yet (will explore in future)
 * Change order of hand poses
 * Change number index based hand posing to gripmapping dictionary type
   * This allows for maintainability so you can have reordered hand poses without it being stuck to being "index 7" etc
