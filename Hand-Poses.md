@@ -111,7 +111,7 @@ You can either use JerryAr's double handed method (press trigger on offhand near
 ![Closedbolthandle2123-1](https://github.com/user-attachments/assets/6cd864ae-0be0-4062-9e03-fa725681c681)
 ![Closedbolthandle21234-1](https://github.com/user-attachments/assets/76862600-8615-4cae-bade-5aa2508fdce0)
 
-Designed for charging handles on M16 or M4 style rifles and similar AR-pattern firearms.
+For charging handles on M16 or M4 style rifles and similar AR-pattern firearms. May activate on other guns such as the G3A3, so use a generalized hand pose and disable "follow game object rotation" and use template rotation offsets.
 
 ---
 
@@ -120,9 +120,7 @@ Designed for charging handles on M16 or M4 style rifles and similar AR-pattern f
 ![Closedbolt488252-1](https://github.com/user-attachments/assets/71956b05-d54e-45c5-9ac4-1ab44a6c8e9b)
 ![Closedboltr12353-1](https://github.com/user-attachments/assets/90422e08-a4c8-4043-8e40-d3bb2e152b9f)
 
-Pose for AK-style charging handles or any charging mechanism that protrudes from the side of the weapon.
-
-**Use Case:** Operating side-mounted charging handles (AK-47, AK-74, etc.).
+Pose for AK-style charging handles or any charging mechanism that protrudes from the side of the weapon. May activate on other guns such as the FAMAS, so use a generalized hand pose and disable "follow game object rotation" and use template rotation offsets.
 
 ---
 
@@ -132,7 +130,7 @@ Pose for AK-style charging handles or any charging mechanism that protrudes from
 
 Specialized pose for manipulating bolt action rifle handles.
 
-**Note:** Minor rotational issues may occur with bent bolt handle designs like those on a Mosin Nagant.
+**Note:** Minor rotational issues may occur with bent bolt handle designs like those on a Mosin Nagant when using "follow gameobject rotation".
 
 ---
 
