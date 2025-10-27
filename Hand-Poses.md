@@ -148,6 +148,8 @@ Pose designed for pump-action shotgun foregrips.
 
 Pose designed for lever action gun grips and when the lever is operated on lever actions.
 
+Note: Hand does not follow the lever rotation and may have some clipping.
+
 ---
 
 ## Manual Overrides
