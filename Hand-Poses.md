@@ -1,8 +1,11 @@
 # Hand Poses Guide
 
 This guide documents all available hand poses for weapon and item interaction. Each pose is designed for specific types of objects and interactions within the system.
+
 Important to note that hand poses are not perfect, and these are generalised hand poses for every gun except for the guns that have specific subclasses (like derringers).
+
 If there is a particular gun that looks weird, you can try to set a manual override for that pose, or if that pose has a special subclass in the game code, wait for an update for that pose.
+
 
 ## Quick Index
 
