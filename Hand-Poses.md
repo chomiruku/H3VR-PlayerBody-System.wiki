@@ -6,6 +6,7 @@ Important to note that hand poses are not perfect, and these are generalised han
 
 If there is a particular gun that looks weird, you can try to set a manual override for that pose, or if that pose has a special subclass in the game code, wait for an update for that pose.
 
+For these bolt handles: ClosedBoltHandle ClosedBolt OpenBoltChargingHandle OpenBoltReceiverBolt OpenBoltRotatingChargingHandle, you can get away with using the same hand poses, ik targets for them as they all function the same visually.
 
 ## Quick Index
 
