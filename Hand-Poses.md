@@ -1,6 +1,8 @@
 # Hand Poses Guide
 
 This guide documents all available hand poses for weapon and item interaction. Each pose is designed for specific types of objects and interactions within the system.
+Important to note that hand poses are not perfect, and these are generalised hand poses for every gun except for the guns that have specific subclasses (like derringers).
+If there is a particular gun that looks weird, you can try to set a manual override for that pose, or if that pose has a special subclass in the game code, wait for an update for that pose.
 
 ## Quick Index
 
@@ -21,12 +23,12 @@ This guide documents all available hand poses for weapon and item interaction. E
 - [OpenBoltChargingHandle](#openboltcharginghandle)
 - [OpenBoltReceiverBolt](#openboltreceiverbolt)
 - [OpenBoltRotatingChargingHandle](#openboltrotatingcharginghandle)
-- [LeverActionFirearm](#leveractionfirearm)
-- [LeverActionFirearmUnlocked](#leveractionfirearmunlocked)
+- [LeverActionFirearm](#leveractionfirearm-leveractionfirearmunlocked)
+- [LeverActionFirearmUnlocked](#leveractionfirearm-leveractionfirearmunlocked)
 - [CappedGrenade](#cappedgrenade)
 - [G11ChargingHandle](#g11charginghandle)
 - [RPG7Foregrip](#rpg7foregrip)
-- [Manual Overrides](#manual override)
+- [Manual Overrides](#manual-overrides)
 
 ---
 
@@ -135,6 +137,66 @@ Specialized pose for manipulating bolt action rifle handles.
 ![Shotgun1453-1](https://github.com/user-attachments/assets/09e607bf-419c-4c21-b97a-f65083338bea)
 
 Pose designed for pump-action shotgun foregrips.
+
+---
+
+## LeverActionFirearm LeverActionFirearmUnlocked
+
+![Leveraction-1](https://github.com/user-attachments/assets/7d19985f-a95e-4506-92e1-970975f1a72d)
+
+Pose designed for lever action gun grips and when the lever is operated on lever actions.
+
+---
+
+## Manual Overrides
+![Krissvector-1](https://github.com/user-attachments/assets/e63063ab-870a-44c8-b83d-a2a582530d9b)
+
+You can define custom hand poses for specific guns or gun families using pattern matching in the gripId field.
+
+Pattern Syntax:
+- EXACT:gunname:griptype       - Matches exact GameObject name (e.g., "EXACT:krissvector45:HandGuard")
+- STARTSWITH:pattern:griptype  - Matches names starting with pattern (e.g., "STARTSWITH:krissvector:HandGuard")
+- CONTAINS:pattern:griptype    - Matches names containing pattern (e.g., "CONTAINS:vector:HandGuard")
+- griptype                     - Default grip (no pattern matching)
+
+Matching Priority (most specific to least specific):
+1. EXACT matches
+2. STARTSWITH matches
+3. CONTAINS matches
+4. Default grip
+
+Example Use Cases:
+1. Vertical foregrip for Kriss Vector family:
+- gripId: "STARTSWITH:krissvector:HandGuard"
+- Will match: krissvector45, krissvector9mm, krissvector45acp, etc.
+
+2. Single gun override:
+- gripId: "EXACT:krissvector45:HandGuard"
+- Will match: Only krissvector45 (exact GameObject name)
+
+3. Generic vector family:
+- gripId: "CONTAINS:vector:HandGuard"
+- Will match: Any gun with "vector" in the name
+
+All pattern matching is case-insensitive.
+
+How to Set Up in Unity Inspector:
+1. Add your default "HandGuard" grip mapping as usual
+2. Create additional grip mappings for specific guns:
+  - Set gripId to "STARTSWITH:krissvector:HandGuard" (or EXACT/CONTAINS)
+  - Configure the IK target and animator parameter for this custom pose
+  - Adjust rotation/position as needed for the vertical grip
+3. When you grab a gun named "krissvector45", it will use the custom pose
+4. When you grab other guns, they'll use the default "HandGuard" pose
+
+![Auga1-1](https://github.com/user-attachments/assets/ed4b6273-ff2c-4a2f-b363-043cedf3d035)
+> AugA1 Example (STARTSWITH:AugA1:Handguard)
+
+![Carlgustaf-1](https://github.com/user-attachments/assets/5d78775e-d0ed-4195-a65f-8fb82ea78cff)
+> Carl Gustaf Example (STARTSWITH:CarlGustafM2:Gun STARTSWITH:CarlGustafM2:Handguard)
+
+![Minigun-1](https://github.com/user-attachments/assets/b0cd9ad3-05aa-4e9b-894e-82311d209513)
+> Minigun example (STARTSWITH:minigun:Handguard)
 
 ---
 
