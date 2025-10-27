@@ -17,6 +17,16 @@ This guide documents all available hand poses for weapon and item interaction. E
 - [ClosedBolt](#closedbolt)
 - [BoltActionHandle](#boltactionhandle)
 - [TubeFedShotgunHandle](#tubefedshotgunhandle)
+- [Derringer](#derringer)
+- [OpenBoltChargingHandle](#openboltcharginghandle)
+- [OpenBoltReceiverBolt](#openboltreceiverbolt)
+- [OpenBoltRotatingChargingHandle](#openboltrotatingcharginghandle)
+- [LeverActionFirearm](#leveractionfirearm)
+- [LeverActionFirearmUnlocked](#leveractionfirearmunlocked)
+- [CappedGrenade](#cappedgrenade)
+- [G11ChargingHandle](#g11charginghandle)
+- [RPG7Foregrip](#rpg7foregrip)
+- [Manual Overrides](#manual override)
 
 ---
 
