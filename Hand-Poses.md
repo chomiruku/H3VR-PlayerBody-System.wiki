@@ -4,9 +4,9 @@ This guide documents all available hand poses for weapon and item interaction. E
 
 Important to note that hand poses are not perfect, and these are generalised hand poses for every gun except for the guns that have specific subclasses (like derringers).
 
-If there is a particular gun that looks weird, you can try to set a manual override for that pose, or if that pose has a special subclass in the game code, wait for an update for that pose.
+If there is a particular gun that looks weird, you can try to set a manual override for that pose, or if that type of gun has a special subclass in the game code, wait for an update for that pose.
 
-For these bolt handles: ClosedBoltHandle ClosedBolt OpenBoltChargingHandle OpenBoltReceiverBolt OpenBoltRotatingChargingHandle, you can get away with using the same hand poses, ik targets for them as they all function the same visually.
+For these bolt handles: ClosedBoltHandle ClosedBolt OpenBoltChargingHandle OpenBoltReceiverBolt OpenBoltRotatingChargingHandle, you can get away with using the same hand poses and ik targets and deactivating "follow gameobject rotation" for them as they all function the same visually (and certain guns use whichever bolt handle it feels like using).
 
 ## Quick Index
 
