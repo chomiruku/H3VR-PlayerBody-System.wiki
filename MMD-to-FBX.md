@@ -25,6 +25,7 @@ This guide covers the optional process of converting MMD (MikuMikuDance) models 
    - If you have multiple Blender versions installed, find it at: `C:\Program Files\Blender Foundation\Blender 2.91\blender.exe`
 
 2. Click **General** to dismiss the startup screen
+
    ![general](https://github.com/user-attachments/assets/f9edab2b-3cce-44ef-a3e3-cd05eef33b22)
 
 3. Delete the default scene objects:
@@ -121,9 +122,7 @@ The CATS (Cats Blender Plugin) is essential for importing MMD models and convert
 For proper VR functionality with the PlayerBody system, you need to separate different body parts into individual meshes.
 
 See the **[[Separating Meshes]]** wiki page for detailed instructions on:
-- Separating head, body, and clothing meshes
-- Organizing mesh hierarchy
-- Naming conventions for VR compatibility
+- Separating head, body, and hand meshes
 
 ---
 
