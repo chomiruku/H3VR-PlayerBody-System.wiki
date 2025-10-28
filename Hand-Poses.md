@@ -470,12 +470,11 @@ gripId: CONTAINS:vector:HandGuard
 
 **Goal:** Custom main grip and foregrip for AUG A1 family
 ```
-Primary Grip:  STARTSWITH:AugA1:Gun
 Handguard:     STARTSWITH:AugA1:Handguard
 ```
 
 ![Auga1-1](https://github.com/user-attachments/assets/ed4b6273-ff2c-4a2f-b363-043cedf3d035)
-*AUG A1 with custom dual grip configuration*
+*AUG A1 with custom handguard grip configuration*
 
 ---
 
