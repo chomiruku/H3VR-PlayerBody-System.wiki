@@ -65,7 +65,22 @@ If you see this menu, you are set. If you don't redo the process again.
 ---
 
 ## Importing
-placeholder
+
+After extracting the mmd model you find, find the .pmx for it
+
+![pmxfile](https://github.com/user-attachments/assets/d5d0993e-6fda-4859-be36-cabf67d6bd08)
+
+Go back to CATS plugin and click import model
+
+![clickimportmodel](https://github.com/user-attachments/assets/ee614fbb-2ecf-497b-964b-e0535cb46e21)
+
+Find the PMX file you extracted import it
+
+![clickimport](https://github.com/user-attachments/assets/d2759a0a-4408-43bb-859c-6d606f47fcbc)
+
+You should see a gray model and your hierarchy has the model in it
+
+![graymodel](https://github.com/user-attachments/assets/74d80ecc-5d9d-451b-9df4-0ef893eb64e7)
 
 ## Fixing
 placeholder
