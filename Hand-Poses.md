@@ -340,11 +340,7 @@ The following bolt handle types share similar visual behavior and can use the sa
 
 ### RPG7Foregrip
 
-**Description:** Grip pose specifically designed for the RPG-7's distinctive forward grip assembly.
-
-**Features:**
-- Optimized for the RPG-7's unique balance and weight distribution
-- Works with the launcher's shield and trigger mechanism
+**Description:** Grip pose specifically designed for the RPG-7's forward grip assembly.
 
 ---
 
